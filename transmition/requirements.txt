@@ -1,0 +1,14 @@
+# 图像处理依赖
+Pillow>=10.0.0
+
+# 编译为EXE文件依赖
+pyinstaller>=6.0.0
+
+# 信号处理和数学计算依赖
+numpy>=1.20.0
+
+# PlutoSDR控制依赖
+pyadi-iio>=0.0.15
+
+# CRC校验依赖
+crcmod>=1.7

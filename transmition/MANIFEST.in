@@ -1,0 +1,19 @@
+# 包含README文件
+include README.md
+
+# 包含依赖文件
+include requirements.txt
+
+# 不包含测试文件
+prune test_*.py
+
+# 不包含日志文件
+prune *.log
+
+# 不包含Python缓存文件
+prune __pycache__/
+
+# 不包含音频和图像文件
+prune *.mp3
+prune *.wav
+prune *.png

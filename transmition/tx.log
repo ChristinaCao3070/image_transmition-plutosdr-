@@ -1,0 +1,33 @@
+2026-01-30 11:26:16,175 - ERROR - 程序运行失败: 148
+2026-01-30 11:26:16,175 - ERROR - 错误类型: KeyError
+2026-01-30 11:26:16,176 - ERROR - 堆栈信息: Traceback (most recent call last):
+  File "H:\Plutosdr_test\transmition\tx.py", line 73, in main
+    send_frames(pluto, frames, args.sample_rate, qam16_modulate)
+  File "H:\Plutosdr_test\transmition\pluto\pluto_controller.py", line 90, in send_frames
+    modulated_data = modulation_func(frame)
+  File "H:\Plutosdr_test\transmition\modulation\qam_modulation.py", line 41, in qam16_modulate
+    symbol = qam16_map[bits]
+KeyError: 148
+
+2026-01-30 11:33:45,648 - ERROR - 程序运行失败: Buffer length different than data length. Cannot change buffer length on the fly
+2026-01-30 11:33:45,660 - ERROR - 错误类型: Exception
+2026-01-30 11:33:45,662 - ERROR - 堆栈信息: Traceback (most recent call last):
+  File "H:\Plutosdr_test\transmition\tx.py", line 73, in main
+    send_frames(pluto, frames, args.sample_rate, qam16_modulate)
+  File "H:\Plutosdr_test\transmition\pluto\pluto_controller.py", line 93, in send_frames
+    pluto.tx(modulated_data)
+  File "F:\py_3106\lib\site-packages\adi\rx_tx.py", line 486, in tx
+    raise Exception(
+Exception: Buffer length different than data length. Cannot change buffer length on the fly
+
+2026-01-30 11:39:49,447 - ERROR - 程序运行失败: Buffer length different than data length. Cannot change buffer length on the fly
+2026-01-30 11:39:49,448 - ERROR - 错误类型: Exception
+2026-01-30 11:39:49,448 - ERROR - 堆栈信息: Traceback (most recent call last):
+  File "H:\Plutosdr_test\transmition\tx.py", line 73, in main
+    send_frames(pluto, frames, args.sample_rate, qam16_modulate)
+  File "H:\Plutosdr_test\transmition\pluto\pluto_controller.py", line 92, in send_frames
+    pluto.tx(modulated_data)
+  File "F:\py_3106\lib\site-packages\adi\rx_tx.py", line 486, in tx
+    raise Exception(
+Exception: Buffer length different than data length. Cannot change buffer length on the fly
+

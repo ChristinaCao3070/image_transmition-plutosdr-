@@ -1,0 +1,2 @@
+[console_scripts]
+plutosdr_tx = transmition.tx:main
